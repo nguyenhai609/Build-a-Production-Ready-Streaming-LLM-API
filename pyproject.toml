@@ -1,0 +1,28 @@
+[project]
+name = "build-production-ready-streaming-llm-api"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "nguyenhai609", email = "nguyenhai609dev@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "fastapi>=0.165.2",
+    "jinja2>=3.1.6",
+    "langchain>=1.5.2",
+    "langchain-groq>=1.2.1",
+    "langchain-tavily>=0.2.18",
+    "langgraph>=1.2.25",
+    "langsmith>=0.16.8",
+    "pydantic-settings>=2.16.4",
+    "python-dotenv>=1.2.4",
+    "uvicorn>=0.55.0",
+]
+
+[project.scripts]
+build-production-ready-streaming-llm-api = "build_production_ready_streaming_llm_api:main"
+
+[build-system]
+requires = ["uv_build>=0.12.5,<0.13.0"]
+build-backend = "uv_build"
